@@ -1,0 +1,16 @@
+{
+  "internalname": "B_EN_SPAWN_EGG_55fa0313",
+  "displayname": "Böen-Spawn-Egg",
+  "material": "BREEZE_SPAWN_EGG",
+  "cmd": 0,
+  "category": "SONSTIGES",
+  "damage": 0,
+  "lore": [
+    "",
+    "Gewinntyp » Item",
+    "Seltenheit » Jackpot"
+  ],
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:1b,color:\"#A289CF\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"B\",underlined:0b},{bold:1b,color:\"#9B83C8\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"ö\",underlined:0b},{bold:1b,color:\"#957CC1\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#8E76BA\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#876FB3\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"-\",underlined:0b},{bold:1b,color:\"#8169AC\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"S\",underlined:0b},{bold:1b,color:\"#7A62A5\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"p\",underlined:0b},{bold:1b,color:\"#735C9E\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#6C5597\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"w\",underlined:0b},{bold:1b,color:\"#664F90\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#5F4889\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"-\",underlined:0b},{bold:1b,color:\"#584282\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"E\",underlined:0b},{bold:1b,color:\"#523B7B\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"g\",underlined:0b},{bold:1b,color:\"#4B3574\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"g\",underlined:0b}],text:\"\"},\"minecraft:lore\":[{extra:[{bold:0b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Gewinntyp \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"aqua\",italic:0b,text:\"Item\"}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Seltenheit \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"dark_red\",italic:0b,text:\"Jackpot\"}],text:\"\"}]},count:1,id:\"minecraft:breeze_spawn_egg\"}",
+  "capturedAt": "2026-11-28T19:16:18.041666400Z",
+  "source": "multimod-scanner"
+}
