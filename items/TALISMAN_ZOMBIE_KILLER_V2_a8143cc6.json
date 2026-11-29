@@ -1,0 +1,24 @@
+{
+  "internalname": "TALISMAN_ZOMBIE_KILLER_V2_a8143cc6",
+  "displayname": "Talisman ✦ Zombie Killer v2",
+  "material": "ROTTEN_FLESH",
+  "cmd": 0,
+  "category": "NAHRUNG",
+  "damage": 0,
+  "lore": [
+    " ",
+    "Gewinntyp » ;;; OPDrop ;;;",
+    "Seltenheit » Episch"
+  ],
+  "enchantments": {
+    "minecraft:smite": 10,
+    "minecraft:knockback": 4,
+    "minecraft:sweeping_edge": 5,
+    "minecraft:unbreaking": 10,
+    "minecraft:fire_aspect": 5,
+    "minecraft:looting": 4
+  },
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:1b,color:\"light_purple\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Talisman \",underlined:0b},{bold:1b,color:\"gray\",italic:0b,text:\"✦ \"},{bold:1b,color:\"dark_red\",italic:0b,text:\"Zombie Killer \"},{bold:1b,color:\"aqua\",italic:0b,text:\"v2\"}],text:\"\"},\"minecraft:enchantments\":{\"minecraft:fire_aspect\":5,\"minecraft:knockback\":4,\"minecraft:looting\":4,\"minecraft:smite\":10,\"minecraft:sweeping_edge\":5,\"minecraft:unbreaking\":10},\"minecraft:lore\":[{extra:[\" \"],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Gewinntyp \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"gold\",italic:0b,obfuscated:1b,text:\";;;\"},{italic:0b,obfuscated:0b,text:\" \"},{bold:1b,color:\"gold\",italic:0b,text:\"OPDrop \"},{bold:0b,color:\"gold\",italic:0b,obfuscated:1b,text:\";;;\"}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Seltenheit \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{bold:1b,color:\"dark_purple\",italic:0b,text:\"Episch\"}],text:\"\"}]},count:1,id:\"minecraft:rotten_flesh\"}",
+  "capturedAt": "2026-11-29T11:29:19.592334Z",
+  "source": "multimod-scanner"
+}
