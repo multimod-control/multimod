@@ -1,0 +1,20 @@
+{
+  "internalname": "ANGEL_UNZERST_RBAR_a227be00",
+  "displayname": "Angel (Unzerstörbar)",
+  "material": "FISHING_ROD",
+  "cmd": 0,
+  "category": "WERKZEUGE",
+  "damage": 0,
+  "lore": [
+    " ",
+    "Gewinntyp » ;;; OPDrop ;;;",
+    "Seltenheit » Episch"
+  ],
+  "enchantments": {
+    "minecraft:luck_of_the_sea": 4,
+    "minecraft:lure": 5
+  },
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:1b,color:\"aqua\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Angel \",underlined:0b},{bold:0b,color:\"blue\",italic:0b,text:\"(Unzerstörbar)\"}],text:\"\"},\"minecraft:enchantments\":{\"minecraft:luck_of_the_sea\":4,\"minecraft:lure\":5},\"minecraft:lore\":[{extra:[\" \"],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Gewinntyp \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"gold\",italic:0b,obfuscated:1b,text:\";;;\"},{italic:0b,obfuscated:0b,text:\" \"},{bold:1b,color:\"gold\",italic:0b,text:\"OPDrop \"},{bold:0b,color:\"gold\",italic:0b,obfuscated:1b,text:\";;;\"}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Seltenheit \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{bold:1b,color:\"dark_purple\",italic:0b,text:\"Episch\"}],text:\"\"}],\"minecraft:unbreakable\":{}},count:1,id:\"minecraft:fishing_rod\"}",
+  "capturedAt": "2026-11-29T11:28:51.970438500Z",
+  "source": "multimod-scanner"
+}
