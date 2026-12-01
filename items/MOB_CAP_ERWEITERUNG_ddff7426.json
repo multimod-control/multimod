@@ -1,0 +1,22 @@
+{
+  "internalname": "MOB_CAP_ERWEITERUNG_ddff7426",
+  "displayname": "Mob-Cap Erweiterung",
+  "material": "PAPER",
+  "cmd": 0,
+  "category": "SONSTIGES",
+  "damage": 0,
+  "lore": [
+    "Glückwunsch, du hast eine",
+    "Mob-Cap Erweiterung",
+    "um 5 gewonnen.",
+    "",
+    "Bitte melde dich im Ticket-Support,",
+    "um dein Ticket einzulösen.",
+    "",
+    "Gewinntyp » Item",
+    "Seltenheit » Legendär"
+  ],
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:1b,color:\"green\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Mob-Cap Erweiterung\",underlined:0b}],text:\"\"},\"minecraft:lore\":[{extra:[{bold:1b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Glückwunsch, du hast eine\",underlined:0b}],text:\"\"},{extra:[{bold:1b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Mob-Cap Erweiterung\",underlined:0b}],text:\"\"},{extra:[{bold:1b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"um 5 gewonnen.\",underlined:0b}],text:\"\"},\"\",{extra:[{bold:0b,color:\"red\",italic:1b,obfuscated:0b,strikethrough:0b,text:\"Bitte melde dich im Ticket-Support,\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"red\",italic:1b,obfuscated:0b,strikethrough:0b,text:\"um dein Ticket einzulösen.\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Gewinntyp \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"aqua\",italic:0b,text:\"Item\"}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Seltenheit \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"red\",italic:0b,text:\"Legendär\"}],text:\"\"}]},count:1,id:\"minecraft:paper\"}",
+  "capturedAt": "2026-12-01T02:32:17.817286400Z",
+  "source": "multimod-scanner"
+}
