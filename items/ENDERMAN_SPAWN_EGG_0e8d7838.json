@@ -1,0 +1,16 @@
+{
+  "internalname": "ENDERMAN_SPAWN_EGG_0e8d7838",
+  "displayname": "Enderman-Spawn-Egg",
+  "material": "ENDERMAN_SPAWN_EGG",
+  "cmd": 0,
+  "category": "SONSTIGES",
+  "damage": 0,
+  "lore": [
+    "",
+    "Gewinntyp » Item",
+    "Seltenheit » Jackpot"
+  ],
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:1b,color:\"#343434\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"E\",underlined:0b},{bold:1b,color:\"#343434\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#333333\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"d\",underlined:0b},{bold:1b,color:\"#333333\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#333333\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"r\",underlined:0b},{bold:1b,color:\"#333333\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"m\",underlined:0b},{bold:1b,color:\"#323232\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#323232\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#323232\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"-\",underlined:0b},{bold:1b,color:\"#313131\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"S\",underlined:0b},{bold:1b,color:\"#313131\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"p\",underlined:0b},{bold:1b,color:\"#313131\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#303030\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"w\",underlined:0b},{bold:1b,color:\"#303030\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#303030\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"-\",underlined:0b},{bold:1b,color:\"#303030\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"E\",underlined:0b},{bold:1b,color:\"#2F2F2F\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"g\",underlined:0b},{bold:1b,color:\"#2F2F2F\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"g\",underlined:0b}],text:\"\"},\"minecraft:lore\":[{extra:[{bold:0b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Gewinntyp \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"aqua\",italic:0b,text:\"Item\"}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Seltenheit \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"dark_red\",italic:0b,text:\"Jackpot\"}],text:\"\"}]},count:1,id:\"minecraft:enderman_spawn_egg\"}",
+  "capturedAt": "2026-12-08T18:40:43.041472200Z",
+  "source": "multimod-scanner"
+}
