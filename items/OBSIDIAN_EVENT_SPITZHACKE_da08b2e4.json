@@ -1,0 +1,18 @@
+{
+  "internalname": "OBSIDIAN_EVENT_SPITZHACKE_da08b2e4",
+  "displayname": "OBSIDIAN EVENT SPITZHACKE",
+  "material": "DIAMOND_PICKAXE",
+  "cmd": 0,
+  "category": "WERKZEUGE",
+  "damage": 0,
+  "lore": [
+    "Signiert von SkyGuyTV am 15.05.2020"
+  ],
+  "enchantments": {
+    "minecraft:infinity": 1,
+    "minecraft:unbreaking": 5
+  },
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:1b,color:\"yellow\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"OBSIDIAN EVENT SPITZHACKE\",underlined:0b}],text:\"\"},\"minecraft:enchantments\":{\"minecraft:infinity\":1,\"minecraft:unbreaking\":5},\"minecraft:lore\":[{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Signiert von \",underlined:0b},{color:\"red\",italic:0b,text:\"SkyGuyTV\"},{italic:0b,text:\" \"},{color:\"gray\",italic:0b,text:\"am 15.05.2020\"}],text:\"\"}],\"minecraft:repair_cost\":1},count:1,id:\"minecraft:diamond_pickaxe\"}",
+  "capturedAt": "2026-12-08T18:40:43.058054400Z",
+  "source": "multimod-scanner"
+}
