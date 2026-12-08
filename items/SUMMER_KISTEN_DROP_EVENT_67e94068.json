@@ -1,0 +1,20 @@
+{
+  "internalname": "SUMMER_KISTEN_DROP_EVENT_67e94068",
+  "displayname": "SUMMER KISTEN DROP EVENT",
+  "material": "DIAMOND_PICKAXE",
+  "cmd": 0,
+  "category": "WERKZEUGE",
+  "damage": 0,
+  "lore": [
+    "'Summer Event Item'"
+  ],
+  "enchantments": {
+    "minecraft:unbreaking": 10,
+    "minecraft:mending": 1,
+    "minecraft:efficiency": 6,
+    "minecraft:fortune": 3
+  },
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:1b,color:\"dark_red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"SUMMER KISTEN DROP EVENT\",underlined:0b}],text:\"\"},\"minecraft:enchantments\":{\"minecraft:efficiency\":6,\"minecraft:fortune\":3,\"minecraft:mending\":1,\"minecraft:unbreaking\":10},\"minecraft:lore\":[{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"'\",underlined:0b},{bold:1b,color:\"dark_red\",italic:0b,text:\"Summer Event Item\"},{bold:0b,color:\"gray\",italic:0b,text:\"'\"}],text:\"\"}],\"minecraft:repair_cost\":3},count:1,id:\"minecraft:diamond_pickaxe\"}",
+  "capturedAt": "2026-12-08T18:40:43.056052100Z",
+  "source": "multimod-scanner"
+}
