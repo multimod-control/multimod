@@ -1,0 +1,25 @@
+{
+  "internalname": "ACHTERBAHN_PICKE_ca7c54f8",
+  "displayname": "☺ Achterbahn Picke ☺",
+  "material": "NETHERITE_PICKAXE",
+  "cmd": 0,
+  "category": "WERKZEUGE",
+  "damage": 0,
+  "lore": [
+    "",
+    "↳ Als Geschenk zur Teilnahme",
+    "↳ am Achterbahn Projekt",
+    "",
+    "Signiert von leDevin am 04.09.2021"
+  ],
+  "enchantments": {
+    "minecraft:unbreaking": 5,
+    "minecraft:mending": 1,
+    "minecraft:sharpness": 5,
+    "minecraft:efficiency": 5,
+    "minecraft:fortune": 3
+  },
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:0b,color:\"green\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"☺ \",underlined:0b},{bold:1b,color:\"red\",italic:0b,text:\"Achterbahn \"},{bold:1b,color:\"gray\",italic:0b,text:\"Picke \"},{bold:0b,color:\"green\",italic:0b,text:\"☺\"}],text:\"\"},\"minecraft:enchantments\":{\"minecraft:efficiency\":5,\"minecraft:fortune\":3,\"minecraft:mending\":1,\"minecraft:sharpness\":5,\"minecraft:unbreaking\":5},\"minecraft:lore\":[{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"dark_gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"↳ \",underlined:0b},{color:\"gray\",italic:0b,text:\"Als Geschenk zur Teilnahme\"}],text:\"\"},{extra:[{bold:0b,color:\"dark_gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"↳ \",underlined:0b},{color:\"gray\",italic:0b,text:\"am Achterbahn Projekt\"}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Signiert von \",underlined:0b},{color:\"dark_red\",italic:0b,text:\"leDevin \"},{color:\"gray\",italic:0b,text:\"am 04.09.2021\"}],text:\"\"}],\"minecraft:repair_cost\":1},count:1,id:\"minecraft:netherite_pickaxe\"}",
+  "capturedAt": "2026-12-08T18:40:43.056052100Z",
+  "source": "multimod-scanner"
+}
