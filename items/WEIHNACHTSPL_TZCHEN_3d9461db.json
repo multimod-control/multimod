@@ -1,0 +1,27 @@
+{
+  "internalname": "WEIHNACHTSPL_TZCHEN_3d9461db",
+  "displayname": "Weihnachtsplätzchen",
+  "material": "COOKIE",
+  "cmd": 0,
+  "category": "NAHRUNG",
+  "damage": 0,
+  "lore": [
+    "",
+    "Frisch vom Blech stibitzt,",
+    "bevor der Weihnachtsmann kam.",
+    "",
+    "Signiert von OPSUCHT am 24.12.2026",
+    "",
+    "➥ Effekt: +2 Herzen (Off-Hand)"
+  ],
+  "tags": [
+    "signiert",
+    "effekt"
+  ],
+  "enchantments": {
+    "minecraft:loyalty": 1
+  },
+  "nbttag": "{components:{\"minecraft:attribute_modifiers\":[{amount:4.0d,id:\"minecraft:85406f99-d105-5681-a72a-ad0dd139487b\",operation:\"add_value\",slot:\"offhand\",type:\"minecraft:max_health\"}],\"minecraft:custom_name\":{extra:[{bold:1b,color:\"#A83A1E\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"W\",underlined:0b},{bold:1b,color:\"#B24A23\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#BB5A28\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"i\",underlined:0b},{bold:1b,color:\"#C56A2E\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#CF7A33\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#D88938\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#E2993D\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#ECA943\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#F5B948\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"t\",underlined:0b},{bold:1b,color:\"#FFC94D\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"s\",underlined:0b},{bold:1b,color:\"#F5B948\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"p\",underlined:0b},{bold:1b,color:\"#ECA943\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"l\",underlined:0b},{bold:1b,color:\"#E2993D\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"ä\",underlined:0b},{bold:1b,color:\"#D88938\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"t\",underlined:0b},{bold:1b,color:\"#CF7A33\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"z\",underlined:0b},{bold:1b,color:\"#C56A2E\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#BB5A28\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#B24A23\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#A83A1E\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b}],text:\"\"},\"minecraft:enchantments\":{\"minecraft:loyalty\":1},\"minecraft:item_name\":{extra:[{bold:1b,color:\"#A83A1E\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"W\",underlined:0b},{bold:1b,color:\"#B24A23\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#BB5A28\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"i\",underlined:0b},{bold:1b,color:\"#C56A2E\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#CF7A33\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#D88938\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#E2993D\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#ECA943\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#F5B948\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"t\",underlined:0b},{bold:1b,color:\"#FFC94D\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"s\",underlined:0b},{bold:1b,color:\"#F5B948\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"p\",underlined:0b},{bold:1b,color:\"#ECA943\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"l\",underlined:0b},{bold:1b,color:\"#E2993D\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"ä\",underlined:0b},{bold:1b,color:\"#D88938\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"t\",underlined:0b},{bold:1b,color:\"#CF7A33\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"z\",underlined:0b},{bold:1b,color:\"#C56A2E\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#BB5A28\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#B24A23\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#A83A1E\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b}],text:\"\"},\"minecraft:lore\":[\"\",{extra:[{bold:0b,color:\"#FFC94D\",italic:1b,obfuscated:0b,strikethrough:0b,text:\"Frisch vom Blech stibitzt,\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"#FFC94D\",italic:1b,obfuscated:0b,strikethrough:0b,text:\"bevor der Weihnachtsmann kam.\",underlined:0b}],text:\"\"},\"\",{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Signiert von \",underlined:0b},{color:\"red\",italic:0b,text:\"OPSUCHT \"},{color:\"gray\",italic:0b,text:\"am \"},{color:\"aqua\",italic:0b,text:\"24.12.2026\"}],text:\"\"},\"\",{extra:[{bold:0b,color:\"dark_gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"➥ \",underlined:0b},{color:\"gray\",italic:0b,text:\"Effekt: \"},{color:\"green\",italic:0b,text:\"+2 Herzen \"},{color:\"dark_gray\",italic:1b,text:\"(Off-Hand)\"}],text:\"\"}],\"minecraft:tooltip_display\":{hidden_components:[\"minecraft:attribute_modifiers\",\"minecraft:enchantments\"]}},count:1,id:\"minecraft:cookie\"}",
+  "capturedAt": "2026-12-24T12:31:31.368453100Z",
+  "source": "multimod-scanner"
+}
