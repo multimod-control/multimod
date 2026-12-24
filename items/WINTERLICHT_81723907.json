@@ -1,0 +1,28 @@
+{
+  "internalname": "WINTERLICHT_81723907",
+  "displayname": "Winterlicht",
+  "material": "SOUL_LANTERN",
+  "cmd": 0,
+  "category": "BLOECKE",
+  "damage": 0,
+  "lore": [
+    "",
+    "Das Winterlicht erhellt die verschneite",
+    "Landschaft und zaubert ein warmes Glühen in die Nacht.",
+    "",
+    "➥ Effekt: +20% Geschwindigkeit (Off-Hand)",
+    " ",
+    "Gewinntyp » ... Weihnachtssack ...",
+    "Seltenheit » Kleines Geschenk"
+  ],
+  "rarity": "Kleines Geschenk",
+  "tags": [
+    "effekt"
+  ],
+  "enchantments": {
+    "minecraft:aqua_affinity": 1
+  },
+  "nbttag": "{components:{\"minecraft:attribute_modifiers\":[{amount:0.2d,id:\"minecraft:585c43fd-d1f6-4833-9012-83103b237018\",operation:\"add_multiplied_base\",slot:\"offhand\",type:\"minecraft:movement_speed\"}],\"minecraft:custom_name\":{extra:[{bold:1b,color:\"#32C8C8\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"W\",underlined:0b},{bold:1b,color:\"#4DD0CF\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"i\",underlined:0b},{bold:1b,color:\"#69D9D7\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#84E1DE\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"t\",underlined:0b},{bold:1b,color:\"#9FE9E5\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#BBF2ED\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"r\",underlined:0b},{bold:1b,color:\"#D6FAF4\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"l\",underlined:0b},{bold:1b,color:\"#D6FAF4\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"i\",underlined:0b},{bold:1b,color:\"#D6FAF4\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#D6FAF4\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#D6FAF4\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"t\",underlined:0b}],text:\"\"},\"minecraft:enchantments\":{\"minecraft:aqua_affinity\":1},\"minecraft:lore\":[\"\",{extra:[{bold:0b,color:\"aqua\",italic:1b,obfuscated:0b,strikethrough:0b,text:\"Das Winterlicht erhellt die verschneite\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"aqua\",italic:1b,obfuscated:0b,strikethrough:0b,text:\"Landschaft und zaubert ein warmes Glühen in die Nacht.\",underlined:0b}],text:\"\"},\"\",{extra:[{bold:0b,color:\"dark_gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"➥ \",underlined:0b},{color:\"gray\",italic:0b,text:\"Effekt: \"},{color:\"green\",italic:0b,text:\"+20% Geschwindigkeit \"},{color:\"dark_gray\",italic:1b,text:\"(Off-Hand)\"}],text:\"\"},{extra:[\" \"],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Gewinntyp \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{italic:0b,obfuscated:0b,text:\" \"},{bold:1b,color:\"#1EA04B\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"W\",underlined:0b},{bold:1b,color:\"#2D984A\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#3D9049\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"i\",underlined:0b},{bold:1b,color:\"#4C8847\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#5B8046\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#6B7845\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#7A7044\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#896842\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#986041\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"t\",underlined:0b},{bold:1b,color:\"#A85840\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"s\",underlined:0b},{bold:1b,color:\"#B7503F\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"s\",underlined:0b},{bold:1b,color:\"#C6483D\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#D6403C\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#E5383B\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"k\",underlined:0b},{bold:0b,italic:0b,text:\" \"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{italic:0b,obfuscated:0b,text:\"\"}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Seltenheit \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{bold:1b,color:\"green\",italic:0b,text:\"Kleines Geschenk\"}],text:\"\"}],\"minecraft:tooltip_display\":{hidden_components:[\"minecraft:attribute_modifiers\",\"minecraft:enchantments\"]}},count:1,id:\"minecraft:soul_lantern\"}",
+  "capturedAt": "2026-12-24T11:58:17.222033600Z",
+  "source": "multimod-scanner"
+}
