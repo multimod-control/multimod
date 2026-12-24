@@ -1,0 +1,20 @@
+{
+  "internalname": "WINTERSPAWNER_138a16a3",
+  "displayname": "Winterspawner",
+  "material": "SPAWNER",
+  "cmd": 0,
+  "category": "SPAWNER",
+  "damage": 0,
+  "lore": [
+    " ",
+    "Gewinntyp » ... Weihnachtssack ...",
+    "Seltenheit » Bescherung"
+  ],
+  "rarity": "Bescherung",
+  "enchantments": {
+    "minecraft:frost_walker": 5
+  },
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:1b,color:\"#32C8C8\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"W\",underlined:0b},{bold:1b,color:\"#44CECD\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"i\",underlined:0b},{bold:1b,color:\"#56D3D2\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#69D9D7\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"t\",underlined:0b},{bold:1b,color:\"#7BDEDC\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#8DE4E0\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"r\",underlined:0b},{bold:1b,color:\"#9FE9E5\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"s\",underlined:0b},{bold:1b,color:\"#B2EFEA\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"p\",underlined:0b},{bold:1b,color:\"#C4F4EF\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#D6FAF4\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"w\",underlined:0b},{bold:1b,color:\"#D6FAF4\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#D6FAF4\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#D6FAF4\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"r\",underlined:0b}],text:\"\"},\"minecraft:enchantments\":{\"minecraft:frost_walker\":5},\"minecraft:lore\":[{extra:[\" \"],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Gewinntyp \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{italic:0b,obfuscated:0b,text:\" \"},{bold:1b,color:\"#1EA04B\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"W\",underlined:0b},{bold:1b,color:\"#2D984A\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#3D9049\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"i\",underlined:0b},{bold:1b,color:\"#4C8847\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#5B8046\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#6B7845\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#7A7044\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#896842\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#986041\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"t\",underlined:0b},{bold:1b,color:\"#A85840\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"s\",underlined:0b},{bold:1b,color:\"#B7503F\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"s\",underlined:0b},{bold:1b,color:\"#C6483D\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#D6403C\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#E5383B\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"k\",underlined:0b},{bold:0b,italic:0b,text:\" \"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{italic:0b,obfuscated:0b,text:\"\"}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Seltenheit \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{bold:1b,color:\"red\",italic:0b,text:\"Bescherung\"}],text:\"\"}],\"minecraft:tooltip_display\":{hidden_components:[\"minecraft:enchantments\"]}},count:1,id:\"minecraft:spawner\"}",
+  "capturedAt": "2026-12-24T11:56:23.051496300Z",
+  "source": "multimod-scanner"
+}
