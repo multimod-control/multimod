@@ -1,0 +1,17 @@
+{
+  "internalname": "SOFORTKAUF_c7191736",
+  "displayname": "Sofortkauf",
+  "material": "PAPER",
+  "cmd": 20201,
+  "category": "SONSTIGES",
+  "damage": 0,
+  "lore": [
+    " ",
+    "Sofortkaufpreis: 24.000.000$",
+    " ",
+    "Klicke 3x zum Kaufen"
+  ],
+  "nbttag": "{components:{\"minecraft:custom_model_data\":{floats:[20201.0f]},\"minecraft:custom_name\":{extra:[{bold:1b,color:\"red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Sofortkauf\",underlined:0b}],text:\"\"},\"minecraft:lore\":[{extra:[\" \"],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Sofortkaufpreis: \",underlined:0b},{color:\"aqua\",italic:0b,text:\"24.000.000\"},{color:\"gray\",italic:0b,text:\"$\"}],text:\"\"},{extra:[\" \"],text:\"\"},{extra:[{bold:0b,color:\"red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Klicke 3x zum Kaufen\",underlined:0b}],text:\"\"}]},count:1,id:\"minecraft:paper\"}",
+  "capturedAt": "2026-12-24T20:12:29.698237800Z",
+  "source": "multimod-scanner"
+}
