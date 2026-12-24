@@ -1,0 +1,17 @@
+{
+  "internalname": "RAHMEN_UNSICHTBAR_23633d28",
+  "displayname": "Rahmen (unsichtbar)",
+  "material": "ITEM_FRAME",
+  "cmd": 0,
+  "category": "SONSTIGES",
+  "damage": 0,
+  "lore": [
+    " ",
+    "Gewinntyp » ... Weihnachtssack ...",
+    "Seltenheit » Kleines Geschenk"
+  ],
+  "rarity": "Kleines Geschenk",
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:0b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Rahmen \",underlined:0b},{color:\"white\",italic:1b,text:\"(unsichtbar)\"}],text:\"\"},\"minecraft:entity_data\":{Invisible:1b,id:\"minecraft:item_frame\"},\"minecraft:lore\":[{extra:[\" \"],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Gewinntyp \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{italic:0b,obfuscated:0b,text:\" \"},{bold:1b,color:\"#1EA04B\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"W\",underlined:0b},{bold:1b,color:\"#2D984A\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#3D9049\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"i\",underlined:0b},{bold:1b,color:\"#4C8847\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#5B8046\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#6B7845\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#7A7044\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#896842\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#986041\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"t\",underlined:0b},{bold:1b,color:\"#A85840\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"s\",underlined:0b},{bold:1b,color:\"#B7503F\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"s\",underlined:0b},{bold:1b,color:\"#C6483D\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#D6403C\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#E5383B\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"k\",underlined:0b},{bold:0b,italic:0b,text:\" \"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{italic:0b,obfuscated:0b,text:\"\"}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Seltenheit \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{bold:1b,color:\"green\",italic:0b,text:\"Kleines Geschenk\"}],text:\"\"}]},count:1,id:\"minecraft:item_frame\"}",
+  "capturedAt": "2026-12-24T11:58:17.220999100Z",
+  "source": "multimod-scanner"
+}
