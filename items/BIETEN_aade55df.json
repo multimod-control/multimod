@@ -1,0 +1,15 @@
+{
+  "internalname": "BIETEN_aade55df",
+  "displayname": "Bieten",
+  "material": "PAPER",
+  "cmd": 20205,
+  "category": "SONSTIGES",
+  "damage": 0,
+  "lore": [
+    " ",
+    "Aktuelles Gebot: 22.000.000$"
+  ],
+  "nbttag": "{components:{\"minecraft:custom_model_data\":{floats:[20205.0f]},\"minecraft:custom_name\":{extra:[{bold:1b,color:\"red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Bieten\",underlined:0b}],text:\"\"},\"minecraft:lore\":[{extra:[\" \"],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Aktuelles Gebot: \",underlined:0b},{color:\"aqua\",italic:0b,text:\"22.000.000\"},{color:\"gray\",italic:0b,text:\"$\"}],text:\"\"}]},count:1,id:\"minecraft:paper\"}",
+  "capturedAt": "2026-12-24T20:12:29.698237800Z",
+  "source": "multimod-scanner"
+}
