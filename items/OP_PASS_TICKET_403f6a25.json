@@ -1,0 +1,23 @@
+{
+  "internalname": "OP_PASS_TICKET_403f6a25",
+  "displayname": "OP-Pass Ticket",
+  "material": "PAPER",
+  "cmd": 0,
+  "category": "SONSTIGES",
+  "damage": 0,
+  "lore": [
+    "Glückwunsch! Du hast",
+    "den OP-Pass für",
+    "ein Chapter gewonnen.",
+    "",
+    "Bitte melde dich im Ticket-Support,",
+    "um dein Ticket einzulösen.",
+    " ",
+    "Gewinntyp » ... Weihnachtssack ...",
+    "Seltenheit » Bescherung"
+  ],
+  "rarity": "Bescherung",
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:1b,color:\"blue\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"OP-Pass Ticket\",underlined:0b}],text:\"\"},\"minecraft:lore\":[{extra:[{bold:1b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Glückwunsch! Du hast\",underlined:0b}],text:\"\"},{extra:[{bold:1b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"den OP-Pass für\",underlined:0b}],text:\"\"},{extra:[{bold:1b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"ein Chapter gewonnen.\",underlined:0b}],text:\"\"},\"\",{extra:[{bold:0b,color:\"red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Bitte melde dich im Ticket-Support,\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"um dein Ticket einzulösen.\",underlined:0b}],text:\"\"},{extra:[\" \"],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Gewinntyp \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{italic:0b,obfuscated:0b,text:\" \"},{bold:1b,color:\"#1EA04B\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"W\",underlined:0b},{bold:1b,color:\"#2D984A\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"e\",underlined:0b},{bold:1b,color:\"#3D9049\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"i\",underlined:0b},{bold:1b,color:\"#4C8847\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#5B8046\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"n\",underlined:0b},{bold:1b,color:\"#6B7845\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#7A7044\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#896842\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"h\",underlined:0b},{bold:1b,color:\"#986041\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"t\",underlined:0b},{bold:1b,color:\"#A85840\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"s\",underlined:0b},{bold:1b,color:\"#B7503F\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"s\",underlined:0b},{bold:1b,color:\"#C6483D\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"a\",underlined:0b},{bold:1b,color:\"#D6403C\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"c\",underlined:0b},{bold:1b,color:\"#E5383B\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"k\",underlined:0b},{bold:0b,italic:0b,text:\" \"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{color:\"green\",italic:0b,obfuscated:1b,text:\".\"},{color:\"red\",italic:0b,obfuscated:1b,text:\".\"},{italic:0b,obfuscated:0b,text:\"\"}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Seltenheit \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{bold:1b,color:\"red\",italic:0b,text:\"Bescherung\"}],text:\"\"}]},count:1,id:\"minecraft:paper\"}",
+  "capturedAt": "2026-12-24T11:56:23.050129Z",
+  "source": "multimod-scanner"
+}
