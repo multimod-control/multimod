@@ -1,0 +1,12 @@
+{
+  "internalname": "SCUSY_5ec6a6f9",
+  "displayname": "scusy",
+  "material": "PLAYER_HEAD",
+  "cmd": 0,
+  "category": "RUESTUNG",
+  "damage": 0,
+  "lore": [],
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:1b,color:\"red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"scusy\",underlined:0b}],text:\"\"},\"minecraft:profile\":{id:[I;-434299203,2138720731,-1490953463,1046071115],name:\"\",properties:[{name:\"textures\",signature:\"Pj55PTIf1wmHjtpQexVFVbX4wDQhclMsVBqeYUERkZOkCDDziuqFPWXu4b3TLJQyQeG6p5o9RBKUMsQaDO6z8pYCIQGAe6S6/QHJlFY3JUTvxDP96laI2OoS538z18IGGXPwFjHNxeyk5ONSNfU8eEFYPfjl7WeBTE9P5TFrYrj1nTMMGk+DtJ+Uh1DQmApJh4E8NTeI+q0gdeXGqUFp1FBk/BUlA3MyZyfinMTh7qxbDo6atffmlu0Cgj+yuUjUBbxQ1hSWSuvTeIIB5pYrOnGnE/QoRS7aa0LH1gNaN070ooeggIh9uh4UraK52oDtOmUaSbf6sxohWXf6/SqHlgMaW69VTYYjHqV0JZNdUQ7dIxPHB9qMGrTCRN0Dyr1vQUubp0UtyNIeemmGiMWVsp2ICkoVXrVwD3whxJ8ZFSDQ8bbsFXkgEpIHeFREBlQoC0ts/zig+rba4H42GzQQAKY5FY9kYMm2QZ7l+kI1lhQmZBCA8su6sDmQKEVdAisNPbiaIVEFcmm3duxJ3yWIRlNBlb2B6EpNtL+b4Fef8I0x+0/AnSqSw63pY3wentEq/y/H/OiUZHKf087B0lZk0WfOUaVNA0TLscOLfbeZTpfIG1Y562Ik9SsmPBlavBnk5foujmCA/X1xxDAm3jpzTIhsUqo+QE0V2XXudDUhh/w=\",value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5ODExNjQzMDIyNiwKICAicHJvZmlsZUlkIiA6ICJlNjFkMWViZDdmN2E0OWRiYTcyMWRiMDkzZTU5Yzc0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJzY3VzeSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jMzVjNjFhYWY5YjIxNTgwNmUxMmExNjdjMTYzNzRmNTM5YzVmYWNlOGI5ZWM1ODliOWM5MWRmYTg5ODI3MmJmIgogICAgfQogIH0KfQ==\"}]}},count:1,id:\"minecraft:player_head\"}",
+  "capturedAt": "2026-12-24T20:12:29.697078900Z",
+  "source": "multimod-scanner"
+}
