@@ -1,0 +1,12 @@
+{
+  "internalname": "STEINPLATTEN_e80de5eb",
+  "displayname": "Steinplatten",
+  "material": "PAPER",
+  "cmd": 635,
+  "category": "SONSTIGES",
+  "damage": 0,
+  "lore": [],
+  "nbttag": "{components:{\"minecraft:custom_model_data\":{floats:[635.0f]},\"minecraft:custom_name\":{extra:[{bold:1b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Steinplatten\",underlined:0b}],text:\"\"},\"minecraft:item_name\":{extra:[{bold:1b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Steinplatten\",underlined:0b}],text:\"\"}},count:1,id:\"minecraft:paper\"}",
+  "capturedAt": "2026-12-29T19:20:34.157913200Z",
+  "source": "multimod-scanner"
+}
