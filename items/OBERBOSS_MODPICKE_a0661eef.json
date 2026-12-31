@@ -1,0 +1,35 @@
+{
+  "internalname": "OBERBOSS_MODPICKE_a0661eef",
+  "displayname": "Oberboss Modpicke",
+  "material": "DIAMOND_PICKAXE",
+  "cmd": 0,
+  "category": "WERKZEUGE",
+  "damage": 0,
+  "lore": [
+    "",
+    "Die Macht des Moderators.",
+    "",
+    "Signiert von oberboss1 am 01.01.2027",
+    "",
+    "Limitiert auf 100 Stück",
+    "",
+    "Gewinntyp » Item",
+    "Seltenheit » Legendär",
+    "",
+    "LIMITIERT!",
+    "Nur noch 99 verfügbar!"
+  ],
+  "rarity": "Legendär",
+  "tags": [
+    "signiert"
+  ],
+  "enchantments": {
+    "minecraft:mending": 1,
+    "minecraft:fortune": 3,
+    "minecraft:efficiency": 6,
+    "minecraft:unbreaking": 5
+  },
+  "nbttag": "{components:{\"minecraft:custom_name\":{extra:[{bold:1b,color:\"red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Oberboss Modpicke\",underlined:0b}],text:\"\"},\"minecraft:enchantments\":{\"minecraft:efficiency\":6,\"minecraft:fortune\":3,\"minecraft:mending\":1,\"minecraft:unbreaking\":5},\"minecraft:item_name\":{extra:[{bold:1b,color:\"red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Oberboss Modpicke\",underlined:0b}],text:\"\"},\"minecraft:lore\":[\"\",{extra:[{bold:0b,color:\"red\",italic:1b,obfuscated:0b,strikethrough:0b,text:\"Die Macht des Moderators.\",underlined:0b}],text:\"\"},\"\",{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Signiert von \",underlined:0b},{color:\"red\",italic:0b,text:\"oberboss1 \"},{color:\"gray\",italic:0b,text:\"am \"},{color:\"aqua\",italic:0b,text:\"01.01.2027\"}],text:\"\"},\"\",{extra:[{bold:1b,color:\"red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Limitiert auf 100 Stück\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Gewinntyp \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"aqua\",italic:0b,text:\"Item\"}],text:\"\"},{extra:[{bold:0b,color:\"gray\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Seltenheit \",underlined:0b},{color:\"dark_gray\",italic:0b,text:\"» \"},{color:\"red\",italic:0b,text:\"Legendär\"}],text:\"\"},{extra:[{bold:0b,color:\"white\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"\",underlined:0b}],text:\"\"},{extra:[{bold:1b,color:\"dark_red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"LIMITIERT!\",underlined:0b}],text:\"\"},{extra:[{bold:0b,color:\"red\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Nur noch 99 verfügbar!\",underlined:0b}],text:\"\"}]},count:1,id:\"minecraft:diamond_pickaxe\"}",
+  "capturedAt": "2026-12-31T23:12:42.187284Z",
+  "source": "multimod-scanner"
+}
